@@ -5,3 +5,5 @@ My to-do list
 4. complete introductory readings
 5. form or join study groups
 6. schedule weekly coding practice sessions
+7. Back up all project files and code repositories
+8. Attend at least one tech workshop
